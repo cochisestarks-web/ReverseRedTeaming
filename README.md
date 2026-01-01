@@ -1,16 +1,21 @@
 # Reverse Red Teaming
 Manifesto
 
-Reverse Red Teaming – Refined Manifesto (Narrative / “Cover Letter” Piece)
-Title: Reverse Red Teaming: Twenty Years of Adversarial Operations Applied to AI Systems
+Reverse Red Teaming 
+
+Reverse Red Teaming: Twenty Years of Adversarial Operations Applied to AI Systems
+
 I spent two decades managing retail operations in high-adversity environments. Systems failed predictably: incentives misaligned, metrics were gamed, cascades accelerated under resource constraints. My response was not blame but prevention—proactive simulation of failure modes, constitutional constraints built into architecture, continuous monitoring of degradation.
 This is red teaming by another name. The substrate has changed from human teams to silicon models; the practice has not.
+
 Core Framework
+
 Workers are not consumable resources. They are infrastructure to maintain. Drawing from Hawaiian concepts of mālama (care and preservation) and kuleana (responsibility as privilege), dignity becomes a functional requirement, not an aspirational value. Burnout, overload, and turnover are measured as system degradation, not personal failing.
 The same lens applies to LLMs: behavioral drift, context poisoning, reward hacking, and attractor states are degradation signals requiring telemetry and preventative design.
-Observed Transferable Patterns
 
+Observed Transferable Patterns
 Metric gaming → RLHF reward hacking
+
 Cascading staff shortages → Prompt injection chains and context window degradation
 Pre-mortem planning → Long-horizon stress testing beyond short benchmarks
 Constitutional rules (never optimize efficiency at human cost) → Persistent value anchors in interactions
